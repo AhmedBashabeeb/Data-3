@@ -82,6 +82,7 @@ Ieder maakt de bestanden voor het eigen deel. Zo werkt er maar één persoon teg
 | `audio.py` | audio opschonen en audiofeatures | Malak |
 | `tekst.py` | bio's opschonen en tekstfeatures | Ghadeer |
 | `beeld.py` | hoezen opschonen en beeldfeatures | Ahmed |
+| `metadata.py` | MusicBrainz en Discogs opschonen | Tonna |
 | `integratie.py` | bronnen samenvoegen tot `tracks_verrijkt` | Tonna, review Ahmed |
 | `kwaliteit.py` | kwaliteitscontroles en rapporten | hele team |
 | `pijplijn.py` | start alles met één commando | hele team |

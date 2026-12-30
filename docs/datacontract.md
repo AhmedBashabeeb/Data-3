@@ -24,6 +24,8 @@ Vul een ontbrekende meting nooit met 0.
 | `track_mbid` | tekst | ja | alleen bij een MusicBrainz-match |
 | `artiest_naam` | tekst | nee | |
 | `titel` | tekst | nee | |
+| `album` | tekst | ja | nodig voor deelvraag 2 |
+| `releasejaar` | geheel getal | ja | nodig voor deelvraag 1 |
 | `genre_jamendo` | lijst van tekst | ja | een track kan meer genres hebben |
 | `genre_musicbrainz` | tekst | ja | apart bewaren, niet samenvoegen |
 | `genre_discogs` | tekst | ja | apart bewaren, niet samenvoegen |

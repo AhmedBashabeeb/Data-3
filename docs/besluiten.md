@@ -13,12 +13,11 @@ Zet hier elk besluit neer, nieuwste bovenaan. Schrijf op wat we kozen en waarom.
 
 | Datum | Besluit | Waarom | Wie |
 |---|---|---|---|
+| 21-09-2026 | Geen webscraping | Het docententeam maakte dit onderdeel optioneel (Brightspace-mededeling "Scrapen", 21-09-2026). Onze bronnen hebben een API of een open dump. | docententeam en team |
 | 30-12-2026 | Zelfde werkwijze in GitHub als bij DataLab | iedereen kan ermee werken zonder iets nieuws te leren | voorstel Ahmed, team moet nog akkoord geven |
 
 ## Open vragen
 
-- Wat is de precieze inleverdatum op Brightspace?
-- Webscraping: het plan zegt dat dit volgens het docententeam optioneel is, maar de opdracht en rubric vragen erom. Bewaar die mededeling als bewijs, of vraag het na bij de docent.
 - Mogen en kunnen we hoezen van Jamendo gebruiken? Nu heeft maar 17 van de 98 tracks een hoes.
 
 ## Risicolog
