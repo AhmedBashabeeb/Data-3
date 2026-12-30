@@ -35,8 +35,8 @@ De hoofdvraag staat in [README.md](README.md). De velden van de eindtabel staan 
 |---|---|---|
 | Tonna | Ahmed | `AhmedBashabeeb` |
 | Ahmed | Malak | `malakje` |
-| Malak | Ghadeer | nog invullen |
-| Ghadeer | Tonna | `25154133` |
+| Malak | Ghadeer | `ghadeertjuee` |
+| Ghadeer | Tonna | `TonnaTekle` |
 
 ## Afspraken voor code
 
