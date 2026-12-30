@@ -1,8 +1,8 @@
 # Planning per lesweek
 
-**Inleveren is in lesweek 18.** Volgens onze DataLab-planning is dat 18 t/m 22 januari 2027. **Zoek de precieze dag en tijd op in de inlevermap op Brightspace en vul die hier in: ........**
+**Uiterste inleverdatum op Brightspace: zondag 24 januari 2027**, voor het portfolio én het individuele reflectieverslag. We leveren zelf in op **vrijdag 22 januari**.
 
-We plannen zo dat alles op vrijdag 15 januari af is. Dan blijft lesweek 18 over voor controle en fouten.
+De features en de samengevoegde tabel zijn af op vrijdag 15 januari. Lesweek 18 is voor de laatste tests, het rapport, de reflecties en de controle.
 
 | Lesweek | Data | Wat af moet zijn |
 |---|---|---|
