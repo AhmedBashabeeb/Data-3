@@ -110,7 +110,7 @@ Analyses en experimenten komen in `notebooks/`.
 |---|---|
 | Malak Alshehabi | Jamendo (audio) en MusicBrainz |
 | Ghadeer Alhassany | Last.fm (tekst), stakeholders en ethiek |
-| Tonna Tekle | Discogs (SQL), koppelen en integratie |
+| Tonna Tekle | Discogs (SQL), bewerken van MusicBrainz en Discogs, koppelen en integratie |
 | Ahmed Bashabeeb | Cover Art Archive (beeld), architectuur, datacontract en risico's |
 
 Docent: Pascal van den Bosch.
