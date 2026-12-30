@@ -1,0 +1,38 @@
+# Sleutels: nooit in git
+.env
+.env.*
+!.env.example
+
+# Data: nooit in git. Alleen data/README.md wordt gecommit.
+data/*
+!data/README.md
+
+# Vangnet, voor data die per ongeluk buiten data/ staat.
+# Kleine testbestanden in tests/fixtures/ mogen wel.
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.xml.gz
+*.mp3
+*.wav
+!tests/fixtures/**
+
+# Python en uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Besturingssysteem en editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
